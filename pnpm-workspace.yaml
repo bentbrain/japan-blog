@@ -5,9 +5,13 @@ allowBuilds:
 patchedDependencies:
   emdash@1.2.0: patches/emdash@1.2.0.patch
 overrides:
+  '@emnapi/core@2.0.0-beta.2': '1.11.3'
+  '@emnapi/runtime@2.0.0-beta.2': '1.11.3'
   'body-parser@>=2 <2.4.0': '2.4.0'
   'undici@>=7 <7.30.1': '7.30.1'
   'fast-uri@>=3 <3.1.9': '3.1.9'
   'qs@>=6 <6.16.1': '6.16.1'
   'sanitize-html@>=2 <2.18.1': '2.18.1'
   'seroval@>=1 <1.7.7': '1.7.7'
+  'rolldown@>=1.2.0 <1.2.17': '1.2.19'
+  'vite@>=8.3.0 <8.3.7': '8.3.8'
